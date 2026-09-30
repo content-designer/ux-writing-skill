@@ -2,6 +2,19 @@
 
 Use this template to design clear, encouraging onboarding experiences that help users succeed quickly.
 
+## Contents
+
+- [Onboarding Principles](#onboarding-principles)
+- [Core Flow Structure](#core-flow-structure)
+- Templates: [Welcome Screen](#template-welcome-screen), [Account Setup](#template-account-setup), [Feature Introduction](#template-feature-introduction), [First Success / Completion](#template-first-success--completion)
+- [Onboarding Step Checklist](#onboarding-step-checklist)
+- [Content Patterns by Step Type](#content-patterns-by-step-type) — welcome, permission, tutorial, completion
+- [Tone Variations](#tone-variations) — professional/B2B, consumer, technical
+- [Multi-Screen Flow Example](#multi-screen-flow-example)
+- [Common Mistakes to Avoid](#common-mistakes-to-avoid)
+- [Quick Flow Builder](#quick-flow-builder)
+- [Testing Your Onboarding](#testing-your-onboarding)
+
 ## Onboarding Principles
 
 1. **Show value early** — Help users succeed in their first session

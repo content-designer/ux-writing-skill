@@ -2,6 +2,21 @@
 
 Connect this skill to Figma so your agent can review and improve UX copy directly from your designs. Perfect for content designers, product designers, and anyone who needs to audit or enhance UX text in Figma mockups.
 
+Read it when the copy you need to review lives in a Figma file rather than in code or a doc.
+
+## Contents
+
+- [What You Can Do](#what-you-can-do)
+- [Quick Example](#quick-example)
+- [Setup: Connect Figma to Your Agent](#setup-connect-figma-to-your-agent) — [Claude Code](#setup-claude-code), [Codex](#setup-codex), [Cursor](#setup-cursor)
+- [How to Use](#how-to-use) — sharing a link, reviewing a flow, rewriting copy
+- [Example Workflows](#example-workflows) — audits, voice and tone checks, cross-platform comparison
+- [Tips for Best Results](#tips-for-best-results)
+- [Troubleshooting](#troubleshooting) — access errors, disconnected MCP server, skill not activating
+- [Advanced Usage](#advanced-usage) — documentation, voice charts, test copy, localization prep
+- [Resources](#resources)
+- [Feedback](#feedback)
+
 ## What You Can Do
 
 Once connected, you can:

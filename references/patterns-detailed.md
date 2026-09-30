@@ -2,6 +2,22 @@
 
 This document provides extended examples of common UX text patterns applied across three different product voices: TAPP Transit (helpful, efficient, trustworthy), 'appee Social Game (playful, competitive, rewarding), and Sturgeon Club (sophisticated, exclusive, elegant).
 
+Read it when you have chosen a pattern in SKILL.md and want to see how the same string changes as the voice changes.
+
+## Contents
+
+- [Titles](#titles) — brand, content, category, and task titles
+- [Buttons](#buttons) — primary, secondary, and destructive actions
+- [Links](#links) — navigational and contextual
+- [Error Messages](#error-messages) — inline, detour, and blocking
+- [Success Messages](#success-messages) — simple and detailed confirmations
+- [Empty States](#empty-states) — first-use, user-cleared, and error
+- [Notifications](#notifications) — action-required and passive
+- [Form Fields](#form-fields) — labels, instructions, and placeholders
+- [Controls](#controls)
+- [Instructions](#instructions)
+- [Key Differences by Voice](#key-differences-by-voice)
+
 ## Titles
 
 ### Brand Title
