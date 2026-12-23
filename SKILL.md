@@ -84,7 +84,7 @@ Copy is part of the accessible experience, not a layer on top of it.
 - Never rely on color alone; pair the indicator with text — "Error: Email must include @".
 - Use visible labels, not placeholder-only fields.
 - Provide text alternatives for icons and images.
-- Target 8-14 words per sentence (8 words ≈ 100% comprehension, 14 ≈ 90%).
+- Keep critical instructions to 8-14 words per sentence. Targets for other copy are in `references/benchmarks.md`.
 - Avoid "this"/"that" with no clear noun — screen reader users lose the visual context.
 
 Depth: `references/accessibility-guidelines.md` (screen readers, cognitive accessibility,
