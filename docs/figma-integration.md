@@ -422,8 +422,8 @@ In **Cursor**, reference it in your prompt:
 
 ### "I don't have access to that Figma file"
 
-1. Make sure the file is set to "Anyone with the link can view"
-2. Check that you're signed into the same Figma account you authenticated with
+1. Check that you're signed into the same Figma account you authenticated with
+2. Check that this account can open the file. If it can't, ask the file owner to give it access; don't make the file public to fix this
 3. Try copying the link again — it may have been truncated or expired
 4. For Codex, make sure you're using a Dev Mode section link, not just the file URL
 
