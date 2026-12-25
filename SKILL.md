@@ -71,7 +71,8 @@ user's situation. Work out purpose, context, emotional state, and stakes before 
    - *Clear*: specific verbs, consistent terminology, unambiguous meaning; check readability.
 4. **Check accessibility** (below) **and length** — targets per element, character budgets, and
    reading levels by audience are in `references/benchmarks.md`.
-5. **Score it** against `references/content-usability-checklist.md` before handing it over.
+5. **Score audits and larger pieces**, such as a full screen or flow, against
+   `references/content-usability-checklist.md` before handing them over. Skip this for single strings.
 6. **Test and measure** — review with the team, test with users when possible, and iterate on task
    completion and comprehension.
 
@@ -107,7 +108,7 @@ translation, high-stress contexts).
 | `references/benchmarks.md` | You need a concrete length, character, or reading-level target |
 | `references/accessibility-guidelines.md` | Writing for screen readers, translation, or high-stress contexts |
 | `references/voice-chart-template.md` | Creating a product voice chart |
-| `references/content-usability-checklist.md` | Scoring finished copy before handover |
+| `references/content-usability-checklist.md` | Scoring an audit or larger piece before handover |
 | `examples/real-world-improvements.md` | You want before/after transformations with analysis |
 | `templates/error-message-template.md` | Writing any error message |
 | `templates/empty-state-template.md` | Writing an empty state |
