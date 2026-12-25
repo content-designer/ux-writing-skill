@@ -29,7 +29,7 @@ The type decides the wording pattern, when the message appears, and where it sit
 
 ## Template
 
-### Inline Error (Form Validation)
+### Validation Error (Inline)
 **Format**: Brief, immediate correction guidance
 
 ```
@@ -44,7 +44,7 @@ The type decides the wording pattern, when the message appears, and where it sit
 
 ---
 
-### Detour Error (Recoverable Problem)
+### System Error (Modal/Banner)
 **Format**: Problem + Solution
 
 ```
@@ -62,7 +62,7 @@ The type decides the wording pattern, when the message appears, and where it sit
 
 ---
 
-### Blocking Error (System Issue)
+### Blocking Error (Full-Screen)
 **Format**: Clear explanation + Timeline + Reassurance
 
 ```
