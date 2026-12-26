@@ -2,6 +2,22 @@
 
 Writing accessible content ensures all users—including those using assistive technology, experiencing cognitive differences, or facing situational limitations—can understand and interact with your product.
 
+Read it when the short accessibility checklist in SKILL.md is not enough: screen reader behavior, translation, or copy people read under stress.
+
+## Contents
+
+- [Core Principles](#core-principles) — the four WCAG principles applied to copy
+- [Screen Reader Optimization](#screen-reader-optimization) — how they read, and how to write for them
+- [Cognitive Accessibility](#cognitive-accessibility) — comprehension research and practices
+- [Plain Language Guidelines](#plain-language-guidelines) — reading-level targets and techniques
+- [Multi-Modal Communication](#multi-modal-communication) — never color alone; redundant cues
+- [Forms and Input Accessibility](#forms-and-input-accessibility) — labels, instructions, errors
+- [Writing for Translation](#writing-for-translation) — text expansion, gender-neutral language
+- [High-Stress Context Accessibility](#high-stress-context-accessibility) — errors and time limits
+- [Testing for Accessibility](#testing-for-accessibility)
+- [Quick Reference Checklist](#quick-reference-checklist)
+- [Resources](#resources)
+
 ## Core Principles
 
 ### 1. Perceivable

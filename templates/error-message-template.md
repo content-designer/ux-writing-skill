@@ -8,9 +8,28 @@ Use this template to write clear, actionable error messages that help users reco
 [What failed] [Why it might have failed, if known] [What to do next]
 ```
 
+## Pick the Error Type First
+
+The type decides the wording pattern, when the message appears, and where it sits.
+
+| Type | Pattern | Timing | Location |
+|---|---|---|---|
+| **Validation** (inline) | `[Field] [specific requirement]` | Real-time or on field exit | Below or beside the field |
+| **System** (modal/banner) | `[Action failed]. [Likely cause]. [Recovery step].` | Immediately after failure | Modal dialog or prominent banner |
+| **Blocking** (full-screen) | `[What's blocked]. [Why]. [Specific action needed].` | On app launch or feature access | Full screen or large modal |
+| **Permission** | `[User benefit]. [Permission needed].` | When the feature is first used | In context of the feature |
+
+**Validation examples**: "Email must include @" / "Password must be at least 8 characters" / "Choose a date in the future"
+
+**System examples**: "Payment failed. Your card was declined. Try a different payment method." / "Couldn't save changes. Connection lost. Reconnect and try again." / "Upload failed. File is too large. Choose a file under 10MB."
+
+**Blocking examples**: "Update required. This version is no longer supported. Update now to continue." / "Subscription expired. Your account is paused. Renew subscription to restore access." / "Verification needed. Confirm your email to access features. Check your inbox."
+
+**Permission examples**: "Get notified when orders ship. Enable notifications." / "Find nearby stores. Allow location access." / "Back up your photos. Grant storage permission."
+
 ## Template
 
-### Inline Error (Form Validation)
+### Validation Error (Inline)
 **Format**: Brief, immediate correction guidance
 
 ```
@@ -25,7 +44,7 @@ Use this template to write clear, actionable error messages that help users reco
 
 ---
 
-### Detour Error (Recoverable Problem)
+### System Error (Modal/Banner)
 **Format**: Problem + Solution
 
 ```
@@ -43,7 +62,7 @@ Use this template to write clear, actionable error messages that help users reco
 
 ---
 
-### Blocking Error (System Issue)
+### Blocking Error (Full-Screen)
 **Format**: Clear explanation + Timeline + Reassurance
 
 ```
