@@ -5,6 +5,16 @@ All notable changes to the UX Writing Skill will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Changed
+- Website **Documentation** link now opens the start of the README instead of the usage examples section
+
+### Removed
+- Link to the Mintlify docs site from the README; this repository is now the only home for the docs
+
+---
+
 ## [1.6.0] - 2026-03
 
 ### Added
