@@ -243,4 +243,4 @@ This skill makes UX writing excellence systematic, scalable, and consistent — 
 
 ---
 
-**Status**: Production-ready • **Version**: 1.6.0 • **Last updated**: March 2026
+**Status**: Production-ready • **Version**: 1.7.0 • **Last updated**: December 2026

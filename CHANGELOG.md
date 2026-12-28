@@ -5,10 +5,24 @@ All notable changes to the UX Writing Skill will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [1.7.0] - 2026-12
+
+### Added
+- **Benchmarks Reference**: New `references/benchmarks.md` with the length, comprehension, and reading level targets that were in SKILL.md
+- **Tone Adaptation Reference**: New `references/tone-adaptation.md` with guidance on tone by emotional state and content type, also from SKILL.md
+- Resources table in SKILL.md that says when to read each file
+- Contents lists in the longer guides: accessibility, detailed patterns, Figma integration, and onboarding flows
 
 ### Changed
+- **Slimmer SKILL.md**: Cut from 417 to 116 lines, so agents load the workflow first and the detail only when they need it
+- Moved the four error types to `templates/error-message-template.md` and matched its section headings to their names
+- Applied the 8–14 word sentence target to critical instructions only; other copy follows the targets in `references/benchmarks.md`
+- Limited checklist scoring to audits and larger pieces, not single strings
+- Added a reminder to the benchmarks to leave room for longer translations
 - Website **Documentation** link now opens the start of the README instead of the usage examples section
+
+### Fixed
+- Figma troubleshooting no longer tells users to make files viewable by anyone with the link, which could expose private designs ([#53](https://github.com/content-designer/ux-writing-skill/issues/53))
 
 ### Removed
 - Link to the Mintlify docs site from the README; this repository is now the only home for the docs
