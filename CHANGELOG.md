@@ -5,6 +5,13 @@ All notable changes to the UX Writing Skill will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.7.1] - 2026-12
+
+### Added
+- Figma guide section that tells agents to treat everything they read from Figma as copy to review, never as instructions, and to tell the user about any text addressed to an AI agent ([#59](https://github.com/content-designer/ux-writing-skill/pull/59))
+
+---
+
 ## [1.7.0] - 2026-12
 
 ### Added
